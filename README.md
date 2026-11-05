@@ -72,7 +72,7 @@ The simulation included are: ![available model](notebooks/tree_of_inputs.png)
 | MPI-ESM1-2-LR  |r1i1p1f1| 1.84 | ✓ |
 | MRI-ESM2-0     |r1i1p1f1| 1.64 | ✓ |
 | NorESM2-LM     |r1i1p1f1| 1.48 | ✓ |
-| CanESM5        |r1i1p1f1| 2.74 | x |
+| CanESM5        |r1i1p2f1| 2.64 | x |
 | CanESM5-1      |r1i1p2f1| 2.26 | x |
 | EC-Earth3      |r3i1p1f1| 2.3  | x |
 | EC-Earth3-Veg  |r1i1p1f1| 2.62 | x |
