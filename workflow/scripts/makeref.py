@@ -17,7 +17,8 @@ if __name__ == "__main__":
     output = snakemake.output
 
     region = config["full_region"].copy()
-    del region["tile_buffer"]
+    if 'tile_buffer' in region:
+        del region["tile_buffer"]
     cat_ref = xs.search_data_catalogs(
         **config["extraction"]["reference"][ref]["search_data_catalogs"]
     )
@@ -28,6 +29,12 @@ if __name__ == "__main__":
         **config["extraction"]["reference"][ref]["extract_dataset"],
     )
     ds_ref = ds_dict["D"]
+
+    if "mask" not in ds_ref and "create_mask" in config["extraction"]["reference"]:
+        ds_ref["mask"] = xs.regrid.create_mask(
+            ds_dict["fx"], **config["extraction"]["reference"]["create_mask"]
+        )
+
     ds_ref = xs.clean_up(ds_ref, **config["extraction"]["clean_up"])
 
     # Add fixed fields as coordinates

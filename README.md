@@ -1,7 +1,6 @@
 # ESPO : Ensemble de Simulations Post-traitées d’Ouranos -  CMIP6 / Ouranos Ensemble of Bias-adjusted Simulations - CMIP6
 
-This release is ESPO v2.0.
-TODO: update zenodo
+This branch is for the BAbyGWL project.
 
 ## Context
 The need to adapt to climate change is present in a growing number of fields, leading to an increase in the demand for climate scenarios for often interrelated sectors of activity. In order to meet this growing demand and to ensure the availability of climate scenarios responding to numerous vulnerability, impact, and adaptation (VIA) studies, 
@@ -265,11 +264,7 @@ $ pip install --no-index -r requirements.txt
 7) Run the workflow:
 
 ```bash
-# If not done already, activate the virtual env
-$ source $ENVDIR/<ENV>/bin/modules
-$ source $ENVDIR/<ENV>/bin/activate
-# run the workflow
-$ snakemake --profile simple
+sbatch --time=4:0:0 lancer_snakemake.sh
 ```
 
 Snakemake should build a dag that looks like this (simplified with only one model, one experiment and two subregions) : ![dag of workflow](dag.png)
