@@ -132,8 +132,8 @@ dmypy.json
 .snakemake/
 slurm*
 s_logs*/
-*.sh
 pre-workflow/*.sh
+post-workflow-analysis/*.sh
 .vscode/
 config/paths_*
 config/ARCHES/paths_*

@@ -265,11 +265,7 @@ $ pip install --no-index -r requirements.txt
 7) Run the workflow:
 
 ```bash
-# If not done already, activate the virtual env
-$ source $ENVDIR/<ENV>/bin/modules
-$ source $ENVDIR/<ENV>/bin/activate
-# run the workflow
-$ snakemake --profile simple
+sbatch --time=4:0:0 lancer_snakemake.sh
 ```
 
 Snakemake should build a dag that looks like this (simplified with only one model, one experiment and two subregions) : ![dag of workflow](dag.png)
